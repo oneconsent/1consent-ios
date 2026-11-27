@@ -1,4 +1,4 @@
-# OneConsent for iOS 0.1.1
+# OneConsent for iOS 0.1.3
 
 1Consent consent management for iOS apps. Closed source; see LICENSE.
 

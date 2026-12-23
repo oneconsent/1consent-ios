@@ -1,5 +1,5 @@
 1CONSENT NATIVE SDK LICENCE
-Version dated 18 November 2026
+Version dated 22 December 2026
 
 Copyright (c) 2026 1Consent UG (haftungsbeschränkt).
 All rights reserved, subject to the express grants below and applicable law.
@@ -13,8 +13,9 @@ in the applicable 1Consent account or order ("you").
 
 The "SDK" means the 1Consent-owned native SDK materials supplied with this
 Licence: the Android library app.oneconsent:oneconsent-android, the OneConsent
-binary Swift package, and @1consent/react-native, including their supplied
-bindings, configuration plugin, resources and accompanying documentation.
+binary Swift package, @1consent/react-native, the Flutter packages oneconsent
+and oneconsent_ios, and @1consent/capacitor, including their supplied bindings,
+configuration plugin, resources and accompanying documentation.
 Third-party components are addressed separately in section 6.
 
 An "Application" is an application you own or are authorised to develop or
